@@ -4,7 +4,7 @@
 
 # Office-Morph <br>v2.1
 **.doc, .xls, .ppt ➔ .docx, .xlsx, .pptx**<br>
-<a href="https://pollhammer.org" style="color: white;">Developed by Manuel Pollhammer 2026</a>
+<a href="https://pollhammer.org" style="color: white;">by Manuel Pollhammer 2026</a>
 </div>
 
 ---
